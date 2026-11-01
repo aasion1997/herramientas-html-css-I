@@ -1,0 +1,803 @@
+
+/* 1. COLORES */
+
+$beige: #f5efe5;
+$marron: #493426;
+$terracota: #873f2d;
+$blanco: #ffffff;
+$arena: #e8d5bd;
+
+/* 2. ESTILOS GENERALES */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: $marron;
+  background-color: $beige;
+  line-height: 1.6;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  font-size: 36px;
+  margin-top: 0;
+}
+
+a {
+  color: $terracota;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* 3. ACCESIBILIDAD */
+
+.salto {
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  background-color: $blanco;
+  color: $marron;
+  padding: 12px 18px;
+  border: 2px solid $marron;
+  border-radius: 4px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.salto:focus {
+  left: 10px;
+  outline: 3px solid $terracota;
+  outline-offset: 3px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid $terracota;
+  outline-offset: 4px;
+}
+
+.pie a:focus-visible {
+  outline-color: $blanco;
+}
+
+/* 4. CABECERA */
+
+.cabecera {
+  background-color: #faf7f2;
+  color: $terracota;
+  padding: 18px 0;
+  border-bottom: 1px solid $arena;
+}
+
+.cabecera .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cabecera h1 {
+  font-size: 28px;
+  font-weight: normal;
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  color: $marron;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: $terracota;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* 5. BIENVENIDA */
+
+.bienvenida {
+  background-color: $beige;
+  padding: 85px 0;
+}
+
+.bienvenida-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.bienvenida h2 {
+  font-size: 50px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.bienvenida p {
+  font-size: 17px;
+  max-width: 600px;
+}
+
+.etiqueta {
+  color: $terracota;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.bienvenida-imagen {
+  height: 380px;
+  background-color: $arena;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.bienvenida-imagen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 6. BOTONES */
+
+.boton {
+  display: inline-block;
+  background-color: $terracota;
+  color: $blanco;
+  padding: 13px 24px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+  background-color: $marron;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+/* 7. SEGUNDA SECCIÓN DE INICIO */
+
+.sobre-gastronomia {
+  background-color: #faf7f2;
+  padding: 90px 0;
+}
+
+.gastronomia-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.gastronomia-imagen {
+  height: 430px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.gastronomia-imagen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gastronomia-texto h2 {
+  font-size: 40px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.gastronomia-texto > p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.datos-gastronomia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.dato {
+  background-color: $blanco;
+  border: 1px solid $arena;
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.dato h3 {
+  font-family: Arial, sans-serif;
+  color: $terracota;
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.dato p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* 8. TARJETAS DE INICIO */
+
+.recetas {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.recetas h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.recetas > p {
+  max-width: 650px;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.tarjeta {
+  background-color: $blanco;
+  padding: 20px;
+  border: 1px solid $arena;
+  border-radius: 18px;
+}
+
+.tarjeta img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.tarjeta h3 {
+  font-size: 24px;
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+.tarjeta p {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.tarjeta a {
+  display: inline-block;
+  color: $terracota;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tarjeta a:hover {
+  color: $marron;
+}
+
+.etiqueta-region {
+  display: inline-block;
+  color: $terracota;
+  background-color: $beige;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* 9. REGIONES */
+
+.regiones {
+  background-color: $arena;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.regiones h2 {
+  font-size: 38px;
+}
+
+.regiones p {
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 10. FILTROS */
+
+.filtros-zona {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.filtro {
+  background-color: $blanco;
+  color: $marron;
+  border: 1px solid $arena;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.filtro:hover,
+.filtro.activo {
+  background-color: $terracota;
+  color: $blanco;
+  border-color: $terracota;
+}
+
+.contador-recetas {
+  color: $terracota;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+/* 11. PÁGINA DEL RECETARIO */
+
+.cabecera-recetario {
+  background-color: $beige;
+  padding: 55px 0 35px;
+}
+
+.migas {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.migas a {
+  color: $terracota;
+}
+
+.cabecera-recetario h2 {
+  font-size: 46px;
+  line-height: 1.2;
+  max-width: 900px;
+  margin: 25px 0;
+}
+
+.descripcion-recetario {
+  max-width: 650px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.listado-recetas {
+  background-color: $beige;
+  padding: 20px 0 80px;
+}
+
+.tarjetas-recetario {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+.tarjeta-recetario {
+  display: flex;
+  flex-direction: column;
+  background-color: $blanco;
+  border: 1px solid $arena;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 470px;
+}
+
+.tarjeta-recetario[hidden] {
+  display: none;
+}
+
+.tarjeta-recetario img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.tarjeta-contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  padding: 24px;
+}
+
+.tarjeta-contenido h3 {
+  font-size: 24px;
+  margin: 15px 0 10px;
+}
+
+.tarjeta-contenido p {
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 20px;
+}
+
+.tarjeta-contenido .boton {
+  font-size: 13px;
+  border-radius: 30px;
+  margin-top: auto;
+  padding: 12px 18px;
+}
+
+/* 12. PIE DE PÁGINA */
+
+.pie {
+  background-color: $marron;
+  color: $blanco;
+  text-align: center;
+  padding: 35px 0;
+}
+
+.pie p {
+  margin-top: 0;
+}
+
+.pie a {
+  color: $blanco;
+}
+
+/* 13. TABLETS */
+
+@media (max-width: 900px) {
+
+  .tarjetas,
+  .tarjetas-recetario {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bienvenida-grid,
+  .gastronomia-grid {
+    gap: 30px;
+  }
+
+  .bienvenida h2 {
+    font-size: 40px;
+  }
+
+  .gastronomia-texto h2 {
+    font-size: 32px;
+  }
+
+  .datos-gastronomia {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecera-recetario h2 {
+    font-size: 38px;
+  }
+}
+
+/* 14. MÓVILES */
+
+@media (max-width: 700px) {
+
+  .cabecera .contenedor {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .bienvenida {
+    padding: 50px 0;
+  }
+
+  .bienvenida-grid,
+  .gastronomia-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .bienvenida h2 {
+    font-size: 34px;
+  }
+
+  .bienvenida p {
+    font-size: 16px;
+  }
+
+  .bienvenida-imagen {
+    height: 260px;
+  }
+
+  .sobre-gastronomia {
+    padding: 50px 0;
+  }
+
+  .gastronomia-imagen {
+    height: 300px;
+  }
+
+  .gastronomia-texto h2 {
+    font-size: 30px;
+  }
+
+  .datos-gastronomia {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjetas,
+  .tarjetas-recetario {
+    grid-template-columns: 1fr;
+  }
+
+  .recetas {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .recetas h2,
+  .regiones h2 {
+    font-size: 28px;
+  }
+
+  .regiones {
+    padding: 45px 0;
+  }
+
+  .filtros-zona {
+    gap: 8px;
+  }
+
+  .filtro {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .cabecera-recetario h2 {
+    font-size: 32px;
+  }
+
+  .tarjeta-recetario {
+    min-height: auto;
+  }
+
+  .tarjeta-recetario img {
+    height: 230px;
+  }
+}
+
+
+
+/* 15. PÁGINA DE DETALLE */
+
+.detalle-presentacion {
+  background-color: $beige;
+  padding: 55px 0 60px;
+}
+
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-top: 35px;
+}
+
+.detalle-texto h2 {
+  font-size: 52px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.detalle-texto p {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.detalle-imagen {
+  height: 380px;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.detalle-imagen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Historia */
+
+.detalle-historia {
+  background-color: #faf7f2;
+  padding: 60px 0;
+}
+
+.texto-historia {
+  max-width: 750px;
+}
+
+.texto-historia h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.texto-historia p {
+  font-size: 16px;
+  line-height: 2;
+  margin-bottom: 25px;
+}
+
+/* Galería */
+
+.detalle-galeria {
+  background-color: $beige;
+  padding: 60px 0;
+}
+
+.detalle-galeria h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.galeria-grid img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* Vídeo */
+
+.detalle-video {
+  background-color: #faf7f2;
+  padding: 60px 0 80px;
+}
+
+.contenido-video {
+  max-width: 850px;
+}
+
+.contenido-video h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contenido-video > p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.video-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  background-color: #191919;
+  color: $blanco;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+}
+
+.volver-recetario {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 12px 22px;
+  color: $marron;
+  background-color: $blanco;
+  border: 1px solid $arena;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.volver-recetario:hover {
+  background-color: $arena;
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+  .detalle-grid {
+    gap: 30px;
+  }
+
+  .detalle-texto h2 {
+    font-size: 40px;
+  }
+
+  .galeria-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Móviles */
+
+@media (max-width: 700px) {
+
+  .detalle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle-texto h2 {
+    font-size: 34px;
+  }
+
+  .detalle-imagen {
+    height: 270px;
+  }
+
+  .detalle-historia,
+  .detalle-galeria,
+  .detalle-video {
+    padding: 45px 0;
+  }
+
+  .galeria-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .galeria-grid img {
+    height: 230px;
+  }
+
+  .video-contenedor {
+    min-height: 240px;
+  }
+}

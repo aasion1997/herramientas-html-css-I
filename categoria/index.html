@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recetario de platos tradicionales de la gastronomía española.">
+  <title>Recetario | Sabores de España</title>
+
+  <link rel="stylesheet" href="../src/styles.scss">
+  <script type="module" src="../src/main.js"></script>
+</head>
+
+<body>
+
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+
+      <h1>Sabores de España</h1>
+
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./index.html" aria-current="page">Recetas</a></li>
+          <li><a href="../links/index.html">Enlaces</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- Introducción -->
+
+    <section class="cabecera-recetario">
+      <div class="contenedor">
+
+        <p class="migas">
+          <a href="../index.html">Inicio</a> / Recetario
+        </p>
+
+        <p class="etiqueta">RECETARIO</p>
+        <i data-lucide="utensils"></i>
+        <h2 >Platos emblemáticos de la cocina española</h2>
+
+        <p class="descripcion-recetario">
+          Una selección de recetas tradicionales con su región de origen.
+          Filtra por zona y abre las recetas disponibles para ver su historia,
+          sus imágenes y un vídeo explicativo.
+        </p>
+
+        <div class="filtros-zona" aria-label="Filtrar recetas por zona">
+          <button class="filtro activo" type="button" data-zona="todos">Todos</button>
+          <button class="filtro" type="button" data-zona="mediterranea">Mediterránea</button>
+          <button class="filtro" type="button" data-zona="norte">Norte</button>
+          <button class="filtro" type="button" data-zona="centro">Centro</button>
+          <button class="filtro" type="button" data-zona="sur">Sur</button>
+        </div>
+
+        <p class="contador-recetas" aria-live="polite">Mostrando 6 recetas</p>
+
+      </div>
+    </section>
+
+    <!-- Recetas -->
+
+    <section class="listado-recetas">
+      <div class="contenedor">
+
+        <div class="tarjetas-recetario">
+
+          <!-- Paella -->
+
+          <article class="tarjeta-recetario" data-zona="mediterranea">
+            <img
+              src="../src/images/paella.jpg"
+              alt="Paella valenciana"
+              loading="lazy"
+            >
+
+            <div class="tarjeta-contenido">
+              <span class="etiqueta-region">VALENCIA</span>
+
+              <h3>Paella Valenciana</h3>
+
+              <p>
+                Arroz, azafrán y sofrito cocinado lentamente.
+                Uno de los platos más conocidos de la cocina española.
+              </p>
+
+              <a class="boton" href="../det1/index.html">
+                Ver receta completa →
+              </a>
+            </div>
+          </article>
+
+          <!-- Gazpacho -->
+
+          <article class="tarjeta-recetario" data-zona="sur">
+            <img
+              src="../src/images/gazpacho.jpg"
+              alt="Gazpacho andaluz"
+              loading="lazy"
+            >
+
+            <div class="tarjeta-contenido">
+              <span class="etiqueta-region">ANDALUCÍA</span>
+
+              <h3>Gazpacho Andaluz</h3>
+
+              <p>
+                Sopa fría de tomate, pepino, pimiento y aceite
+                de oliva. Refrescante y veraniega.
+              </p>
+
+              <a class="boton" href="../det2/index.html">
+                Ver receta completa →
+              </a>
+            </div>
+          </article>
+
+          <!-- Tortilla -->
+
+          <article class="tarjeta-recetario" data-zona="centro">
+            <img
+              src="../src/images/tortilla.jpg"
+              alt="Tortilla española de patatas"
+              loading="lazy"
+            >
+
+            <div class="tarjeta-contenido">
+              <span class="etiqueta-region">CENTRO</span>
+
+              <h3>Tortilla Española</h3>
+
+              <p>
+                Patata, huevo y cebolla. Un clásico de bar
+                que se sirve a cualquier hora.
+              </p>
+
+              <span class="boton">Próximamente</span>
+            </div>
+          </article>
+
+          <!-- Pulpo -->
+
+          <article class="tarjeta-recetario" data-zona="norte">
+            <img
+              src="../src/images/pulpo.jpg"
+              alt="Pulpo a la gallega"
+              loading="lazy"
+            >
+
+            <div class="tarjeta-contenido">
+              <span class="etiqueta-region">GALICIA</span>
+
+              <h3>Pulpo a la Gallega</h3>
+
+              <p>
+                Pulpo cocido con patata, pimentón, sal gruesa
+                y un buen aceite de oliva.
+              </p>
+
+              <span class="boton">Próximamente</span>
+            </div>
+          </article>
+
+          <!-- Jamón -->
+
+          <article class="tarjeta-recetario" data-zona="centro">
+            <img
+              src="../src/images/jamon.jpg"
+              alt="Jamón ibérico cortado en lonchas"
+              loading="lazy"
+            >
+
+            <div class="tarjeta-contenido">
+              <span class="etiqueta-region">SALAMANCA</span>
+
+              <h3>Jamón Ibérico</h3>
+
+              <p>
+                Curado de bellota, cortado fino y servido
+                a temperatura ambiente.
+              </p>
+
+              <span class="boton">Próximamente</span>
+            </div>
+          </article>
+
+          <!-- Pintxos -->
+
+          <article class="tarjeta-recetario" data-zona="norte">
+            <img
+              src="../src/images/pintxos.jpg"
+              alt="Pintxos tradicionales del País Vasco"
+              loading="lazy"
+            >
+
+            <div class="tarjeta-contenido">
+              <span class="etiqueta-region">PAÍS VASCO</span>
+
+              <h3>Pintxos Vascos</h3>
+
+              <p>
+                Pequeños bocados sobre pan que se comparten
+                en barra. Cocina en miniatura.
+              </p>
+
+              <span class="boton">Próximamente</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Sabores de España · Gastronomía y tradición</p>
+      <a href="../links/index.html">Fuentes y enlaces de interés</a>
+    </div>
+  </footer>
+
+  <!-- Filtros -->
+
+  <script>
+    const filtros = document.querySelectorAll(".filtro");
+    const recetas = document.querySelectorAll(".tarjeta-recetario");
+    const contador = document.querySelector(".contador-recetas");
+
+    filtros.forEach(function (filtro) {
+      filtro.addEventListener("click", function () {
+        const zona = filtro.dataset.zona;
+        let visibles = 0;
+
+        filtros.forEach(function (boton) {
+          boton.classList.remove("activo");
+        });
+
+        filtro.classList.add("activo");
+
+        recetas.forEach(function (receta) {
+          if (zona === "todos" || receta.dataset.zona === zona) {
+            receta.hidden = false;
+            visibles++;
+          } else {
+            receta.hidden = true;
+          }
+        });
+
+        contador.textContent = "Mostrando " + visibles + " recetas";
+      });
+    });
+  </script>
+
+</body>
+</html>

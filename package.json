@@ -1,0 +1,43 @@
+{
+  "name": "sabores-de-espana",
+  "version": "1.0.0",
+  "source": [
+    "index.html",
+    "categoria/index.html",
+    "det1/index.html",
+    "det2/index.html",
+    "links/index.html"
+  ],
+  "description": "Web sobre recetas tradicionales españolas y gastronomía regional",
+  "keywords": [
+    "recetas",
+    "gastronomía",
+    "cocina",
+    "española",
+    "cocina",
+    "tradicional"
+  ],
+  "homepage": "https://github.com/aasion1997/herramientas-html-css-I#readme",
+  "bugs": {
+    "url": "https://github.com/aasion1997/herramientas-html-css-I/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aasion1997/herramientas-html-css-I.git"
+  },
+  "license": "ISC",
+  "author": "Andrea Asion",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html categoria/index.html det1/index.html det2/index.html links/index.html",
+    "build": "parcel build index.html categoria/index.html det1/index.html det2/index.html links/index.html"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "sass": "^1.107.1"
+  },
+  "dependencies": {
+    "lucide": "^1.66.0"
+  }
+}
