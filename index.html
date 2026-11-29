@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -42,7 +42,28 @@
 
         <div class="bienvenida-texto">
 
-          <p class="etiqueta">COCINA ESPAÑOLA</p>
+
+          <div class="identidad-gastronomica">
+
+            <svg class="icono-gastronomia" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="80"
+              height="67" aria-hidden="true" focusable="false">
+
+              <g class="vapor">
+                <path d="M44 46 C32 35 55 27 44 14" />
+                <path d="M60 46 C48 35 71 27 60 14" />
+                <path d="M76 46 C64 35 87 27 76 14" />
+              </g>
+
+              <path class="plato" d="M18 60 H102 Q94 85 60 85 Q26 85 18 60Z" />
+
+              <path d="M10 60 H110 M35 91 H85" />
+
+            </svg>
+
+            <p class="etiqueta">COCINA ESPAÑOLA</p>
+
+          </div>
+
 
           <h2>Sabores de España, tradición en cada plato</h2>
 
@@ -61,14 +82,11 @@
         </div>
 
         <div class="bienvenida-imagen">
-          <img
-            src="./src/images/optimizadas/portada-768.webp"
-              srcset="./src/images/optimizadas/portada-480.webp 480w,
+          <img src="./src/images/optimizadas/portada-768.webp" srcset="./src/images/optimizadas/portada-480.webp 480w,
                       ./src/images/optimizadas/portada-768.webp 768w,
                       ./src/images/optimizadas/portada-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 15px), (max-width: 1222px) calc(45vw - 25px), 525px"
-            alt="Mesa con platos tradicionales de la gastronomía española"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 15px), (max-width: 1222px) calc(45vw - 25px), 525px"
+            alt="Mesa con platos tradicionales de la gastronomía española">
         </div>
 
       </div>
@@ -80,18 +98,26 @@
       <div class="contenedor gastronomia-grid">
 
         <div class="gastronomia-imagen">
-          <img
-            src="./src/images/optimizadas/gastronomia-768.webp"
-              srcset="./src/images/optimizadas/gastronomia-480.webp 480w,
+          <img src="./src/images/optimizadas/gastronomia-768.webp" srcset="./src/images/optimizadas/gastronomia-480.webp 480w,
                       ./src/images/optimizadas/gastronomia-768.webp 768w,
                       ./src/images/optimizadas/gastronomia-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 15px), (max-width: 1222px) calc(45vw - 22.5px), 527.5px"
-            alt="Productos tradicionales de la gastronomía española"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 15px), (max-width: 1222px) calc(45vw - 22.5px), 527.5px"
+            alt="Productos tradicionales de la gastronomía española" loading="lazy">
         </div>
 
         <div class="gastronomia-texto">
+
+
+          <picture class="imagen-densidad">
+            <source type="image/webp" srcset="./src/images/optimizadas/gastronomia-icono-120.webp 1x,
+            ./src/images/optimizadas/gastronomia-icono-240.webp 2x">
+            <img src="./src/images/optimizadas/gastronomia-icono-120.jpg" srcset="./src/images/optimizadas/gastronomia-icono-120.jpg 1x,
+            ./src/images/optimizadas/gastronomia-icono-240.jpg 2x" width="120" height="120" alt="" loading="lazy">
+          </picture>
+
+
+
+
 
           <p class="etiqueta">EL PROYECTO</p>
 
@@ -152,15 +178,11 @@
 
         <article class="tarjeta">
 
-          <img
-            src="./src/images/optimizadas/paella-768.webp"
-              srcset="./src/images/optimizadas/paella-480.webp 480w,
+          <img src="./src/images/optimizadas/paella-768.webp" srcset="./src/images/optimizadas/paella-480.webp 480w,
                       ./src/images/optimizadas/paella-768.webp 768w,
                       ./src/images/optimizadas/paella-1200.webp 1200w"
-              sizes="(max-width: 700px) calc(90vw - 42px), (max-width: 900px) calc(45vw - 54.5px), (max-width: 1222px) calc(30vw - 58.7px), 308px"
-            alt="Paella valenciana tradicional"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) calc(90vw - 42px), (max-width: 900px) calc(45vw - 54.5px), (max-width: 1222px) calc(30vw - 58.7px), 308px"
+            alt="Paella valenciana tradicional" loading="lazy">
 
           <span class="etiqueta-region">VALENCIA</span>
 
@@ -178,15 +200,11 @@
 
         <article class="tarjeta">
 
-          <img
-            src="./src/images/optimizadas/tortilla-768.webp"
-              srcset="./src/images/optimizadas/tortilla-480.webp 480w,
+          <img src="./src/images/optimizadas/tortilla-768.webp" srcset="./src/images/optimizadas/tortilla-480.webp 480w,
                       ./src/images/optimizadas/tortilla-768.webp 768w,
                       ./src/images/optimizadas/tortilla-1200.webp 1200w"
-              sizes="(max-width: 700px) calc(90vw - 42px), (max-width: 900px) calc(45vw - 54.5px), (max-width: 1222px) calc(30vw - 58.7px), 308px"
-            alt="Tortilla española de patatas"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) calc(90vw - 42px), (max-width: 900px) calc(45vw - 54.5px), (max-width: 1222px) calc(30vw - 58.7px), 308px"
+            alt="Tortilla española de patatas" loading="lazy">
 
           <span class="etiqueta-region">COCINA TRADICIONAL</span>
 
@@ -198,21 +216,17 @@
             Se puede disfrutar como tapa o plato principal.
           </p>
 
-          <a href="./det2/">Conoce la tortilla</a>
+          <a href="./categoria/">Ver tortilla en el recetario</a>
 
         </article>
 
         <article class="tarjeta">
 
-          <img
-            src="./src/images/optimizadas/gazpacho-768.webp"
-              srcset="./src/images/optimizadas/gazpacho-480.webp 480w,
+          <img src="./src/images/optimizadas/gazpacho-768.webp" srcset="./src/images/optimizadas/gazpacho-480.webp 480w,
                       ./src/images/optimizadas/gazpacho-768.webp 768w,
                       ./src/images/optimizadas/gazpacho-1200.webp 1200w"
-              sizes="(max-width: 700px) calc(90vw - 42px), (max-width: 900px) calc(45vw - 54.5px), (max-width: 1222px) calc(30vw - 58.7px), 308px"
-            alt="Gazpacho andaluz servido en un cuenco"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) calc(90vw - 42px), (max-width: 900px) calc(45vw - 54.5px), (max-width: 1222px) calc(30vw - 58.7px), 308px"
+            alt="Gazpacho andaluz servido en un cuenco" loading="lazy">
 
           <span class="etiqueta-region">ANDALUCÍA</span>
 
@@ -224,7 +238,7 @@
             Es especialmente popular durante el verano.
           </p>
 
-          <a href="./categoria/">Descubre más recetas</a>
+          <a href="./det2/">Conoce el gazpacho</a>
 
         </article>
 
@@ -272,4 +286,5 @@
   </footer>
 
 </body>
+
 </html>

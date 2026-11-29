@@ -1,25 +1,18 @@
-// Recommended way, to include only the icons you need.
-import { Utensils,createIcons } from 'lucide';
 
-document.addEventListener("DOMContentLoaded", function () {
+import { Utensils, createIcons } from 'lucide';
 
-  const enlaces = document.querySelectorAll("nav a");
+document.addEventListener('DOMContentLoaded', () => {
 
-  enlaces.forEach(function (enlace) {
-    enlace.addEventListener("click", function () {
-      console.log("Has seleccionado: " + enlace.textContent);
-    });
+  // Inicialización de los iconos de Lucide.
+  createIcons({
+    icons: {
+      Utensils
+    },
+    attrs: {
+      'aria-hidden': 'true',
+      focusable: 'false'
+    }
   });
 
-
-
-
-createIcons({
-  icons: {
-   Utensils
-  }
 });
-
-});
-
 

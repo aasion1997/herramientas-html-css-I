@@ -64,14 +64,25 @@
           </div>
 
           <div class="detalle-imagen">
-            <img
-              src="../src/images/optimizadas/paella-768.webp"
-              srcset="../src/images/optimizadas/paella-480.webp 480w,
-                      ../src/images/optimizadas/paella-768.webp 768w,
-                      ../src/images/optimizadas/paella-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 15px), (max-width: 1222px) calc(45vw - 25px), 525px"
-              alt="Paella valenciana tradicional"
-            >
+             <picture>
+              <source
+                media="(max-width: 700px)"
+                srcset="../src/images/optimizadas/paella-movil.webp"
+                type="image/webp"
+                width="800"
+                height="800"
+              >
+              <img
+                src="../src/images/optimizadas/paella-escritorio.webp"
+                alt="Paella valenciana tradicional"
+                width="1200"
+                height="800"
+              >
+            </picture>
+
+
+
+
           </div>
 
         </div>

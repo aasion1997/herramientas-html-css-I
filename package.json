@@ -1,3 +1,4 @@
+
 {
   "name": "sabores-de-espana",
   "version": "1.0.0",
@@ -14,7 +15,6 @@
     "gastronomía",
     "cocina",
     "española",
-    "cocina",
     "tradicional"
   ],
   "homepage": "https://github.com/aasion1997/herramientas-html-css-I#readme",
@@ -42,11 +42,6 @@
     "lucide": "^1.66.0"
   },
   "browserslist": [
-    "Chrome >= 54",
-    "Firefox >= 49",
-    "Edge >= 14",
-    "Safari >= 10",
-    "iOS >= 10",
-    "Android >= 4.4"
+    "last 10 years"
   ]
 }

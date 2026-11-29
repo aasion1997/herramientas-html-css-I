@@ -66,14 +66,21 @@
           </div>
 
           <div class="detalle-imagen">
-            <img
-              src="../src/images/optimizadas/gazpacho-768.webp"
-              srcset="../src/images/optimizadas/gazpacho-480.webp 480w,
-                      ../src/images/optimizadas/gazpacho-768.webp 768w,
-                      ../src/images/optimizadas/gazpacho-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 15px), (max-width: 1222px) calc(45vw - 25px), 525px"
-              alt="Gazpacho andaluz servido en un cuenco"
-            >
+            <picture>
+              <source
+                media="(max-width: 700px)"
+                srcset="../src/images/optimizadas/gazpacho-movil.webp"
+                type="image/webp"
+                width="800"
+                height="800"
+              >
+              <img
+                src="../src/images/optimizadas/gazpacho-escritorio.webp"
+                alt="Gazpacho andaluz servido en un cuenco"
+                width="1200"
+                height="800"
+              >
+            </picture>
           </div>
 
         </div>

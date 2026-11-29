@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -39,11 +40,12 @@
 
         <p class="migas">
           <a href="../index.html">Inicio</a> / Recetario
-        </p>
+
 
         <p class="etiqueta">RECETARIO</p>
         <i data-lucide="utensils"></i>
-        <h2 >Platos emblemáticos de la cocina española</h2>
+        <h2>Platos emblemáticos de la cocina española</h2>
+
 
         <p class="descripcion-recetario">
           Una selección de recetas tradicionales con su región de origen.
@@ -51,17 +53,27 @@
           sus imágenes y un vídeo explicativo.
         </p>
 
-        <div class="filtros-zona" aria-label="Filtrar recetas por zona">
-          <button class="filtro activo" type="button" data-zona="todos">Todos</button>
-          <button class="filtro" type="button" data-zona="mediterranea">Mediterránea</button>
-          <button class="filtro" type="button" data-zona="norte">Norte</button>
-          <button class="filtro" type="button" data-zona="centro">Centro</button>
-          <button class="filtro" type="button" data-zona="sur">Sur</button>
+        <div class="filtros-zona" role="group" aria-label="Filtrar recetas por zona">
+
+          <button class="filtro activo" type="button" data-zona="todos" aria-pressed="true">Todos</button>
+
+          <button class="filtro" type="button" data-zona="mediterranea" aria-pressed="false">Mediterránea</button>
+
+          <button class="filtro" type="button" data-zona="norte" aria-pressed="false">Norte</button>
+
+          <button class="filtro" type="button" data-zona="centro" aria-pressed="false">Centro</button>
+
+          <button class="filtro" type="button" data-zona="sur" aria-pressed="false">Sur</button>
+
         </div>
 
         <p class="contador-recetas" aria-live="polite">Mostrando 6 recetas</p>
 
       </div>
+    </section>
+
+
+    </div>
     </section>
 
     <!-- Recetas -->
@@ -74,15 +86,11 @@
           <!-- Paella -->
 
           <article class="tarjeta-recetario" data-zona="mediterranea">
-            <img
-              src="../src/images/optimizadas/paella-768.webp"
-              srcset="../src/images/optimizadas/paella-480.webp 480w,
+            <img src="../src/images/optimizadas/paella-768.webp" srcset="../src/images/optimizadas/paella-480.webp 480w,
                       ../src/images/optimizadas/paella-768.webp 768w,
                       ../src/images/optimizadas/paella-1200.webp 1200w"
               sizes="(max-width: 700px) calc(90vw - 2px), (max-width: 900px) calc(45vw - 14.5px), (max-width: 1222px) calc(30vw - 18.7px), 348px"
-              alt="Paella valenciana"
-              loading="lazy"
-            >
+              alt="Paella valenciana" loading="lazy">
 
             <div class="tarjeta-contenido">
               <span class="etiqueta-region">VALENCIA</span>
@@ -103,15 +111,11 @@
           <!-- Gazpacho -->
 
           <article class="tarjeta-recetario" data-zona="sur">
-            <img
-              src="../src/images/optimizadas/gazpacho-768.webp"
-              srcset="../src/images/optimizadas/gazpacho-480.webp 480w,
+            <img src="../src/images/optimizadas/gazpacho-768.webp" srcset="../src/images/optimizadas/gazpacho-480.webp 480w,
                       ../src/images/optimizadas/gazpacho-768.webp 768w,
                       ../src/images/optimizadas/gazpacho-1200.webp 1200w"
               sizes="(max-width: 700px) calc(90vw - 2px), (max-width: 900px) calc(45vw - 14.5px), (max-width: 1222px) calc(30vw - 18.7px), 348px"
-              alt="Gazpacho andaluz"
-              loading="lazy"
-            >
+              alt="Gazpacho andaluz" loading="lazy">
 
             <div class="tarjeta-contenido">
               <span class="etiqueta-region">ANDALUCÍA</span>
@@ -132,15 +136,11 @@
           <!-- Tortilla -->
 
           <article class="tarjeta-recetario" data-zona="centro">
-            <img
-              src="../src/images/optimizadas/tortilla-768.webp"
-              srcset="../src/images/optimizadas/tortilla-480.webp 480w,
+            <img src="../src/images/optimizadas/tortilla-768.webp" srcset="../src/images/optimizadas/tortilla-480.webp 480w,
                       ../src/images/optimizadas/tortilla-768.webp 768w,
                       ../src/images/optimizadas/tortilla-1200.webp 1200w"
               sizes="(max-width: 700px) calc(90vw - 2px), (max-width: 900px) calc(45vw - 14.5px), (max-width: 1222px) calc(30vw - 18.7px), 348px"
-              alt="Tortilla española de patatas"
-              loading="lazy"
-            >
+              alt="Tortilla española de patatas" loading="lazy">
 
             <div class="tarjeta-contenido">
               <span class="etiqueta-region">CENTRO</span>
@@ -159,15 +159,11 @@
           <!-- Pulpo -->
 
           <article class="tarjeta-recetario" data-zona="norte">
-            <img
-              src="../src/images/optimizadas/pulpo-768.webp"
-              srcset="../src/images/optimizadas/pulpo-480.webp 480w,
+            <img src="../src/images/optimizadas/pulpo-768.webp" srcset="../src/images/optimizadas/pulpo-480.webp 480w,
                       ../src/images/optimizadas/pulpo-768.webp 768w,
                       ../src/images/optimizadas/pulpo-1200.webp 1200w"
               sizes="(max-width: 700px) calc(90vw - 2px), (max-width: 900px) calc(45vw - 14.5px), (max-width: 1222px) calc(30vw - 18.7px), 348px"
-              alt="Pulpo a la gallega"
-              loading="lazy"
-            >
+              alt="Pulpo a la gallega" loading="lazy">
 
             <div class="tarjeta-contenido">
               <span class="etiqueta-region">GALICIA</span>
@@ -186,15 +182,11 @@
           <!-- Jamón -->
 
           <article class="tarjeta-recetario" data-zona="centro">
-            <img
-              src="../src/images/optimizadas/jamon-768.webp"
-              srcset="../src/images/optimizadas/jamon-480.webp 480w,
+            <img src="../src/images/optimizadas/jamon-768.webp" srcset="../src/images/optimizadas/jamon-480.webp 480w,
                       ../src/images/optimizadas/jamon-768.webp 768w,
                       ../src/images/optimizadas/jamon-1200.webp 1200w"
               sizes="(max-width: 700px) calc(90vw - 2px), (max-width: 900px) calc(45vw - 14.5px), (max-width: 1222px) calc(30vw - 18.7px), 348px"
-              alt="Jamón ibérico cortado en lonchas"
-              loading="lazy"
-            >
+              alt="Jamón ibérico cortado en lonchas" loading="lazy">
 
             <div class="tarjeta-contenido">
               <span class="etiqueta-region">SALAMANCA</span>
@@ -213,15 +205,11 @@
           <!-- Pintxos -->
 
           <article class="tarjeta-recetario" data-zona="norte">
-            <img
-              src="../src/images/optimizadas/pintxos-768.webp"
-              srcset="../src/images/optimizadas/pintxos-480.webp 480w,
+            <img src="../src/images/optimizadas/pintxos-768.webp" srcset="../src/images/optimizadas/pintxos-480.webp 480w,
                       ../src/images/optimizadas/pintxos-768.webp 768w,
                       ../src/images/optimizadas/pintxos-1200.webp 1200w"
               sizes="(max-width: 700px) calc(90vw - 2px), (max-width: 900px) calc(45vw - 14.5px), (max-width: 1222px) calc(30vw - 18.7px), 348px"
-              alt="Pintxos tradicionales del País Vasco"
-              loading="lazy"
-            >
+              alt="Pintxos tradicionales del País Vasco" loading="lazy">
 
             <div class="tarjeta-contenido">
               <span class="etiqueta-region">PAÍS VASCO</span>
@@ -251,7 +239,8 @@
     </div>
   </footer>
 
-  <!-- Filtros -->
+
+  <!-- Filtros accesibles -->
 
   <script>
     const filtros = document.querySelectorAll(".filtro");
@@ -265,9 +254,11 @@
 
         filtros.forEach(function (boton) {
           boton.classList.remove("activo");
+          boton.setAttribute("aria-pressed", "false");
         });
 
         filtro.classList.add("activo");
+        filtro.setAttribute("aria-pressed", "true");
 
         recetas.forEach(function (receta) {
           if (zona === "todos" || receta.dataset.zona === zona) {
@@ -278,10 +269,13 @@
           }
         });
 
-        contador.textContent = "Mostrando " + visibles + " recetas";
+        contador.textContent = "Mostrando " + visibles +
+          (visibles === 1 ? " receta" : " recetas");
       });
     });
   </script>
 
+
 </body>
+
 </html>
