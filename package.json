@@ -35,9 +35,18 @@
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
     "parcel": "^2.16.4",
-    "sass": "^1.107.1"
+    "sass": "^1.107.1",
+    "sharp": "^0.35.5"
   },
   "dependencies": {
     "lucide": "^1.66.0"
-  }
+  },
+  "browserslist": [
+    "Chrome >= 54",
+    "Firefox >= 49",
+    "Edge >= 14",
+    "Safari >= 10",
+    "iOS >= 10",
+    "Android >= 4.4"
+  ]
 }
