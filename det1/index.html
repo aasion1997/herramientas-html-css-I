@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,7 +25,7 @@
       <nav aria-label="Navegación principal">
         <ul>
           <li><a href="../index.html">Inicio</a></li>
-          <li><a href="../categoria/index.html">Recetas</a></li>
+          <li><a href="../categoria/index.html" aria-current="location">Recetas</a></li>
           <li><a href="../links/index.html">Enlaces</a></li>
         </ul>
       </nav>
@@ -33,7 +33,7 @@
     </div>
   </header>
 
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
 
     <!-- Presentación de la paella -->
 
@@ -43,7 +43,7 @@
         <p class="migas">
           <a href="../index.html">Inicio</a> /
           <a href="../categoria/index.html">Recetario</a> /
-          Paella Valenciana
+          <span aria-current="page">Paella Valenciana</span>
         </p>
 
         <div class="detalle-grid">
@@ -64,20 +64,11 @@
           </div>
 
           <div class="detalle-imagen">
-             <picture>
-              <source
-                media="(max-width: 700px)"
-                srcset="../src/images/optimizadas/paella-movil.webp"
-                type="image/webp"
-                width="800"
-                height="800"
-              >
-              <img
-                src="../src/images/optimizadas/paella-escritorio.webp"
-                alt="Paella valenciana tradicional"
-                width="1200"
-                height="800"
-              >
+            <picture>
+              <source media="(max-width: 700px)" srcset="../src/images/optimizadas/paella-movil.webp" type="image/webp"
+                width="800" height="800">
+              <img src="../src/images/optimizadas/paella-escritorio.webp" alt="Paella valenciana tradicional"
+                width="1200" height="800">
             </picture>
 
 
@@ -136,35 +127,23 @@
 
         <div class="galeria-grid">
 
-          <img
-            src="../src/images/optimizadas/paella-768.webp"
-              srcset="../src/images/optimizadas/paella-480.webp 480w,
+          <img src="../src/images/optimizadas/paella-768.webp" srcset="../src/images/optimizadas/paella-480.webp 480w,
                       ../src/images/optimizadas/paella-768.webp 768w,
                       ../src/images/optimizadas/paella-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
-            alt="Detalle de una paella preparada"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
+            alt="Detalle de una paella preparada" loading="lazy">
 
-          <img
-            src="../src/images/optimizadas/paella-cocina-768.webp"
-              srcset="../src/images/optimizadas/paella-cocina-480.webp 480w,
+          <img src="../src/images/optimizadas/paella-cocina-768.webp" srcset="../src/images/optimizadas/paella-cocina-480.webp 480w,
                       ../src/images/optimizadas/paella-cocina-768.webp 768w,
                       ../src/images/optimizadas/paella-cocina-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
-            alt="Preparación de una paella tradicional"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
+            alt="Preparación de una paella tradicional" loading="lazy">
 
-          <img
-            src="../src/images/optimizadas/paella-ingredientes-768.webp"
-              srcset="../src/images/optimizadas/paella-ingredientes-480.webp 480w,
+          <img src="../src/images/optimizadas/paella-ingredientes-768.webp" srcset="../src/images/optimizadas/paella-ingredientes-480.webp 480w,
                       ../src/images/optimizadas/paella-ingredientes-768.webp 768w,
                       ../src/images/optimizadas/paella-ingredientes-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
-            alt="Ingredientes relacionados con la cocina valenciana"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
+            alt="Ingredientes relacionados con la cocina valenciana" loading="lazy">
 
         </div>
 
@@ -183,19 +162,14 @@
           de la paella valenciana.
         </p>
 
-       <div class="video-contenedor">
-  <iframe
-    src="https://www.youtube.com/embed/vWySIREExjo"
-    title="Vídeo sobre cómo preparar la paella valenciana"
-    width="840"
-    height="473"
-    style="width:100%; aspect-ratio:16/9; height:auto; border:0; border-radius:20px;"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-  </iframe>
-</div>
+        <div class="video-contenedor">
+          <iframe src="https://www.youtube.com/embed/vWySIREExjo" title="Vídeo sobre cómo preparar la paella valenciana"
+            width="840" height="473" style="width:100%; aspect-ratio:16/9; height:auto; border:0; border-radius:20px;"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+          </iframe>
+        </div>
 
         <a class="volver-recetario" href="../categoria/index.html">
           ← Volver al recetario
@@ -221,4 +195,5 @@
   </footer>
 
 </body>
+
 </html>

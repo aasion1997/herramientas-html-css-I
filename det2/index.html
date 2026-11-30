@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Descubre la historia del gazpacho andaluz, sus ingredientes y su preparación tradicional.">
+  <meta name="description"
+    content="Descubre la historia del gazpacho andaluz, sus ingredientes y su preparación tradicional.">
   <title>Gazpacho Andaluz | Sabores de España</title>
 
   <link rel="stylesheet" href="../src/styles.scss">
@@ -26,7 +27,7 @@
       <nav aria-label="Navegación principal">
         <ul>
           <li><a href="../index.html">Inicio</a></li>
-          <li><a href="../categoria/index.html">Recetas</a></li>
+          <li><a href="../categoria/index.html" aria-current="location">Recetas</a></li>
           <li><a href="../links/index.html">Enlaces</a></li>
         </ul>
       </nav>
@@ -34,7 +35,7 @@
     </div>
   </header>
 
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
 
     <!-- Presentación del gazpacho -->
 
@@ -44,7 +45,7 @@
         <p class="migas">
           <a href="../index.html">Inicio</a> /
           <a href="../categoria/index.html">Recetario</a> /
-          Gazpacho Andaluz
+          <span aria-current="page">Gazpacho Andaluz</span>
         </p>
 
         <div class="detalle-grid">
@@ -67,19 +68,10 @@
 
           <div class="detalle-imagen">
             <picture>
-              <source
-                media="(max-width: 700px)"
-                srcset="../src/images/optimizadas/gazpacho-movil.webp"
-                type="image/webp"
-                width="800"
-                height="800"
-              >
-              <img
-                src="../src/images/optimizadas/gazpacho-escritorio.webp"
-                alt="Gazpacho andaluz servido en un cuenco"
-                width="1200"
-                height="800"
-              >
+              <source media="(max-width: 700px)" srcset="../src/images/optimizadas/gazpacho-movil.webp"
+                type="image/webp" width="800" height="800">
+              <img src="../src/images/optimizadas/gazpacho-escritorio.webp" alt="Gazpacho andaluz servido en un cuenco"
+                width="1200" height="800">
             </picture>
           </div>
 
@@ -137,35 +129,23 @@
 
         <div class="galeria-grid">
 
-          <img
-            src="../src/images/optimizadas/gazpacho-tomates-768.webp"
-              srcset="../src/images/optimizadas/gazpacho-tomates-480.webp 480w,
+          <img src="../src/images/optimizadas/gazpacho-tomates-768.webp" srcset="../src/images/optimizadas/gazpacho-tomates-480.webp 480w,
                       ../src/images/optimizadas/gazpacho-tomates-768.webp 768w,
                       ../src/images/optimizadas/gazpacho-tomates-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
-            alt="Tomates maduros utilizados para preparar gazpacho"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
+            alt="Tomates maduros utilizados para preparar gazpacho" loading="lazy">
 
-          <img
-            src="../src/images/optimizadas/gazpacho-aceite-768.webp"
-              srcset="../src/images/optimizadas/gazpacho-aceite-480.webp 480w,
+          <img src="../src/images/optimizadas/gazpacho-aceite-768.webp" srcset="../src/images/optimizadas/gazpacho-aceite-480.webp 480w,
                       ../src/images/optimizadas/gazpacho-aceite-768.webp 768w,
                       ../src/images/optimizadas/gazpacho-aceite-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
-            alt="Aceite de oliva utilizado en la preparación del gazpacho"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
+            alt="Aceite de oliva utilizado en la preparación del gazpacho" loading="lazy">
 
-          <img
-            src="../src/images/optimizadas/gazpacho-servido-768.webp"
-              srcset="../src/images/optimizadas/gazpacho-servido-480.webp 480w,
+          <img src="../src/images/optimizadas/gazpacho-servido-768.webp" srcset="../src/images/optimizadas/gazpacho-servido-480.webp 480w,
                       ../src/images/optimizadas/gazpacho-servido-768.webp 768w,
                       ../src/images/optimizadas/gazpacho-servido-1200.webp 1200w"
-              sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
-            alt="Cuencos de gazpacho andaluz listos para servir"
-            loading="lazy"
-          >
+            sizes="(max-width: 700px) 90vw, (max-width: 900px) calc(45vw - 10px), (max-width: 1222px) calc(30vw - 13.3px), 353.3px"
+            alt="Cuencos de gazpacho andaluz listos para servir" loading="lazy">
 
         </div>
 
@@ -186,13 +166,9 @@
 
         <div class="video-contenedor">
 
-          <iframe
-            src="https://www.youtube.com/embed/iexBDbEdyaA"
-            title="Vídeo de preparación del gazpacho andaluz"
-            width="840"
-            height="473"
-            style="width: 100%; aspect-ratio: 16/9; height: auto; border: 0; border-radius: 20px;"
-            loading="lazy"
+          <iframe src="https://www.youtube.com/embed/iexBDbEdyaA" title="Vídeo de preparación del gazpacho andaluz"
+            width="840" height="473"
+            style="width: 100%; aspect-ratio: 16/9; height: auto; border: 0; border-radius: 20px;" loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen>
@@ -224,4 +200,5 @@
   </footer>
 
 </body>
+
 </html>
